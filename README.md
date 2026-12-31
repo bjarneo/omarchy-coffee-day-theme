@@ -1,6 +1,6 @@
 # Coffee Day for Omarchy
 
-A light coffee theme for [Omarchy](https://omarchy.org/). It has steamed milk backgrounds, espresso text and caramel accents. Six of the seven wallpapers have a silent intro that settles into the desktop image.
+A light coffee theme for [Omarchy](https://omarchy.org/). It has steamed milk backgrounds, espresso text and caramel accents. Each of the seven wallpapers has a silent intro that settles into the desktop image.
 
 ![The seven wallpapers of Coffee Day](screenshots/gallery.webp)
 
@@ -24,7 +24,7 @@ For the dark version, open [Coffee](https://github.com/bjarneo/omarchy-coffee-th
 | --- | --- | --- |
 | [Oasis](backgrounds/1-oasis.webp) | A giant porcelain cup lies in a pale desert, and coffee flows out of it. | The coffee fills the dry sand and becomes a calm river. [Play](backgrounds/intros/1-oasis.mp4) |
 | [Dunes](backgrounds/2-dunes.webp) | Dunes of milk foam have swirls of caramel coffee. | The coffee runs through the foam and becomes lighter. [Play](backgrounds/intros/2-dunes.mp4) |
-| [Slow Morning](backgrounds/3-slow-morning.webp) | A cat lies in the sun beside a cup and a record player. | This wallpaper has no intro. |
+| [Slow Morning](backgrounds/3-slow-morning.webp) | A cat lies in the sun beside a cup and a record player. | The curtain moves, the sun comes in, and the cat lies down. [Play](backgrounds/intros/3-slow-morning.mp4) |
 | [Carafe](backgrounds/4-carafe.webp) | Coffee drops into a glass carafe in the morning sun. | The coffee fills the glass and paints light on the wall. [Play](backgrounds/intros/4-carafe.mp4) |
 | [Window](backgrounds/5-window.webp) | A stoneware cup steams on a table beside an old window. | A bird flies away, the sun rises, and light falls on the wall. [Play](backgrounds/intros/5-window.mp4) |
 | [Harvest](backgrounds/6-harvest.webp) | A white farmhouse stands between rows of coffee bushes. | The morning fog opens and shows the hills. [Play](backgrounds/intros/6-harvest.mp4) |
@@ -36,7 +36,7 @@ For a wide screen, open the [`ultrawide` release](https://github.com/bjarneo/oma
 
 ## Preview
 
-[![Coffee Day with open programs](preview.png)](preview.png)
+[![Coffee Day with btop, Pixeltop and Cliamp on the Oasis wallpaper](preview.png)](preview.png)
 
 ## Credits
 
